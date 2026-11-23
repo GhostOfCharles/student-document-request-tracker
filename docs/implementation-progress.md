@@ -1,7 +1,7 @@
 # Project Implementation Progress
 
-**Last Updated**: 17 November 2026  
-**Current Milestone**: Week 16 Complete (Ready for Week 17 User Acceptance & Rehearsal)  
+**Last Updated**: 23 November 2026  
+**Current Milestone**: Week 17 Complete (Ready for Week 18 Release Freeze & Handover)  
 
 ---
 
@@ -13,12 +13,25 @@
 | **Week 14** | Student registration, service draft editor, publishing controls, availability toggles, profiles, temporary staff password forced resets | Wireframes mapped to implemented routes, version immutability verification, manager permissions test suite (`week14_tests`), isolated browser captures | **COMPLETE** |
 | **Week 15** | Integration and usability testing; verify invalid transitions, uploads, retry races, responsive layouts, error handling; defect resolution | Test matrix (`evidence/week15/test-matrix.md`), defect register (`evidence/week15/defect-register.md`), passing suites, 7 visual demonstrations, updated docs | **COMPLETE** |
 | **Week 16** | Evaluate VPS hosting against persistent Python, MySQL, private storage, HTTPS and scheduler requirements; test environment deployment | Deployment configs (`deploy/`), VPS evaluation (`evidence/week16/vps-evaluation.md`), staging smoke tests, scheduler restart logs, protected download tests, paired restore evidence | **COMPLETE** |
-| **Week 17** | User acceptance with controlled evidence, help content refinement, complete demonstration and recovery rehearsal | Acceptance results, issue dispositions, final interface captures, reproducible demo procedure | *Upcoming* |
-| **Week 18** | Freeze assessed release, finalize documentation, archive evidence, handover and presentation | Tagged GitHub release, migration inventory, final documentation, demonstration recording | *Scheduled* |
+| **Week 17** | User acceptance with controlled evidence, help content refinement, complete demonstration and recovery rehearsal | UAT results (`evidence/week17/uat-results.md`), issue dispositions (`issue-dispositions.md`), `S11`/`T11` Help views, 13 interface captures, demo & recovery procedures | **COMPLETE** |
+| **Week 18** | Freeze assessed release, finalize documentation, archive evidence, handover and presentation | Tagged GitHub release, migration inventory, final documentation, demonstration recording | *Upcoming* |
 
 ---
 
-## 2. Week 16 Verification Checklist
+## 2. Week 17 Verification Checklist
+
+| Criterion | Target | Verification Result | Evidence Reference |
+|---|---|---|---|
+| **Help Content (`S11` & `T11`)** | Searchable Student & Staff Help guides without extra tables | **COMPLETE** | `lib/help_page.dart`, `test/help_page_test.dart`, `05-student-help-s11-desktop.png`, `11-staff-help-t11-desktop.png` |
+| **Static Quality & Unit Tests** | 0 analyzer issues, all Flutter & pytest suites pass | **PASS** (19/19 Flutter, 19/19 Pytest) | `flutter analyze`, `flutter test`, `pytest backend/tests backend/week14_tests` |
+| **Chapter 10 UAT Scenarios** | All 12 acceptance scenarios + 12 additional checks pass | **PASS** (12/12) | `evidence/week17/uat-results.md`, `evidence/week17/verification/uat-acceptance.json` |
+| **Issue Dispositions** | All UAT findings documented and resolved/dispositioned | **DOCUMENTED** (5 items: 4 closed, 1 accepted/info) | `evidence/week17/issue-dispositions.md` |
+| **Demo & Recovery Rehearsal** | Reproducible demo guide + timed disaster recovery rehearsal | **PASS** (`0.828s` backup / `4.876s` restore) | `evidence/week17/demo-procedure.md`, `recovery-rehearsal.md`, `logs/recovery-rehearsal.log` |
+| **Final Interface Captures** | Desktop (`1440px`) and Mobile (`390px`) browser captures | **VERIFIED** (13 captures) | `evidence/week17/screenshots/` |
+
+---
+
+## 3. Week 16 Verification Checklist
 
 | Criterion | Target | Verification Result | Evidence Reference |
 |---|---|---|---|
@@ -32,7 +45,7 @@
 
 ---
 
-## 3. Week 15 Verification Checklist
+## 4. Week 15 Verification Checklist
 
 | Criterion | Target | Verification Result | Evidence Reference |
 |---|---|---|---|
@@ -50,7 +63,7 @@
 
 ---
 
-## 4. Operational State at Handover
+## 5. Operational State at Handover
 
 * **Local Backend Service**: FastAPI running on `http://localhost:8000` (dev) and verified behind Nginx `1.30.4` on `http://localhost:8080` -> `127.0.0.1:8081` (staging).
 * **Database Service**: MySQL 8.4.3 (Laragon) running on port 3306 with schemas `sdrt` (dev seed), `sdrt_test` (disposable test schema), and `sdrt_staging` (isolated Week 16 staging schema).

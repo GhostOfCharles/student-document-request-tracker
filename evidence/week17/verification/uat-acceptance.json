@@ -1,0 +1,164 @@
+{
+  "executed_at": "2026-11-23T01:16:52.631312+00:00",
+  "environment": "staging (Nginx 1.30.4 on :8080 -> FastAPI :8081 -> MySQL 8.4.3 sdrt_staging + Flutter Web release)",
+  "scenarios_total": 12,
+  "scenarios_passed": 12,
+  "scenarios": [
+    {
+      "id": "UAT-02",
+      "scenario": "Invalid submission rejected",
+      "observed": "HTTP 422 (VALIDATION_FAILED)",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:06.287401+00:00"
+    },
+    {
+      "id": "UAT-07",
+      "scenario": "Duplicate request prevention & idempotency mismatch",
+      "observed": "Identical replay returned SDRT-2026-000001; mutated payload blocked with 409 IDEMPOTENCY_CONFLICT",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:07.779293+00:00"
+    },
+    {
+      "id": "UAT-01",
+      "scenario": "Full successful request lifecycle + optimistic lock",
+      "observed": "SDRT-2026-000001 completed; stale row_version rejected with 409",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:08.284601+00:00"
+    },
+    {
+      "id": "UAT-03",
+      "scenario": "Correction & immutable revision resubmission",
+      "observed": "SDRT-2026-000002 returned to under_review with 2 preserved revisions",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:09.024697+00:00"
+    },
+    {
+      "id": "UAT-04",
+      "scenario": "Payment gate & verified approval",
+      "observed": "SDRT-2026-000003 blocked approve with 409 PAYMENT_NOT_VERIFIED until receipt verified, then approved",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:11.767051+00:00"
+    },
+    {
+      "id": "UAT-05",
+      "scenario": "Unauthorized action & cross-student isolation",
+      "observed": "Student -> staff route 403; cross-student request 404; cross-student file 404",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:14.025428+00:00"
+    },
+    {
+      "id": "UAT-06",
+      "scenario": "Unavailable service blocks new submission",
+      "observed": "Deactivated GOOD_MORAL -> submission rejected HTTP 409; reactivated cleanly",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:17.024093+00:00"
+    },
+    {
+      "id": "UAT-08",
+      "scenario": "Durable status notifications delivered & readable",
+      "observed": "14 student notifications delivered via outbox worker; mark-read verified",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:18.698549+00:00"
+    },
+    {
+      "id": "UAT-09",
+      "scenario": "Controlled aging & escalation detection",
+      "observed": "scan() flagged SDRT-2026-000002 (2 open alert(s)) and queued staff alert notification",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:19.021949+00:00"
+    },
+    {
+      "id": "UAT-10",
+      "scenario": "Daily pending request summary (Asia/Manila)",
+      "observed": "Date 2026-11-23: pending_total=2, completed_today=1",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:19.277666+00:00"
+    },
+    {
+      "id": "UAT-11",
+      "scenario": "Transient failure bounded retry & recovery",
+      "observed": "Verified via pytest backend/tests/test_week13.py -k 'retry or failure' (exit=0, no duplicate notifications)",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:39.733144+00:00"
+    },
+    {
+      "id": "UAT-12",
+      "scenario": "Permanent failure surfaced & resolved manually",
+      "observed": "Job 23 transitioned to failed_permanently (INVALID_CONFIGURATION), then resolved_manually by staff",
+      "status": "PASS",
+      "timestamp": "2026-11-23T01:15:41.984622+00:00"
+    }
+  ],
+  "captures": [
+    {
+      "screen": "A01 Login",
+      "file": "01-login-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "S01 Student Dashboard",
+      "file": "02-student-dashboard-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "S02 Services",
+      "file": "03-student-services-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "S07 Student Request Detail",
+      "file": "04-student-request-detail-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "S11 Student Help (Desktop)",
+      "file": "05-student-help-s11-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "S11 Student Help (Mobile Search)",
+      "file": "06-student-help-s11-mobile.png",
+      "viewport": "390x844"
+    },
+    {
+      "screen": "T01 Staff Dashboard",
+      "file": "07-staff-dashboard-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "T03 Staff Request Review",
+      "file": "08-staff-request-review-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "T04 Staff Service Management",
+      "file": "09-staff-services-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "T09 Staff Automation Monitoring",
+      "file": "10-staff-automation-t09-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "T11 Staff Help (Desktop)",
+      "file": "11-staff-help-t11-desktop.png",
+      "viewport": "1440x950"
+    },
+    {
+      "screen": "T11 Staff Help (Mobile)",
+      "file": "12-staff-help-t11-mobile.png",
+      "viewport": "390x844"
+    }
+  ],
+  "recovery_rehearsal": {
+    "backup_duration_seconds": 0.828,
+    "restore_duration_seconds": 4.876,
+    "alembic_revision": "0002_published_children",
+    "requests_restored": 3,
+    "triggers_restored": 22,
+    "file_hashes_verified": 5,
+    "scheduler_resumed": true,
+    "result": "PASS"
+  }
+}

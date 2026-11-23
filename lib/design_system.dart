@@ -1380,6 +1380,7 @@ class StudentAppShell extends StatelessWidget {
     ('Services', Icons.folder_open_outlined),
     ('Requests', Icons.description_outlined),
     ('Notifications', Icons.notifications_none_rounded),
+    ('Help', Icons.help_outline_rounded),
   ];
 
   List<(String, IconData)> get _items => navigationItems ?? _studentItems;

@@ -7,6 +7,7 @@ import 'design_system.dart';
 import 'requirements_form.dart';
 import 'service_management.dart';
 import 'account_pages.dart';
+import 'help_page.dart';
 
 void main() => runApp(const TrackerApp());
 String label(dynamic value) => value
@@ -301,6 +302,7 @@ class _TrackerHomeState extends State<TrackerHome> {
       case 'Detail':
         await fetchDetail(selected!['id']);
       case 'Form':
+      case 'Help':
         break;
     }
   }
@@ -2163,6 +2165,9 @@ class _TrackerHomeState extends State<TrackerHome> {
         },
       );
     }
+    if (screen == 'Help') {
+      return HelpPage(staff: staff);
+    }
     if (data == null && screen != 'Detail') {
       return staff
           ? const Text('Use Retry to load this view.')
@@ -2332,6 +2337,8 @@ class _TrackerHomeState extends State<TrackerHome> {
         return staff ? notifications() : studentNotifications();
       case 'Automation':
         return automation();
+      case 'Help':
+        return HelpPage(staff: staff);
       default:
         return dashboard();
     }
@@ -2368,7 +2375,7 @@ class _TrackerHomeState extends State<TrackerHome> {
         StudentFeedbackBanner(message: success!, success: true),
       if (error != null && !busy)
         StudentErrorState(message: error!, onRetry: () => run(load)),
-      if (busy && data == null && screen != 'Form')
+      if (busy && data == null && screen != 'Form' && screen != 'Help')
         StudentLoadingState(dashboard: screen == 'Dashboard')
       else
         StudentPageEntrance(key: ValueKey(screen), child: content()),
@@ -2382,7 +2389,7 @@ class _TrackerHomeState extends State<TrackerHome> {
         StudentFeedbackBanner(message: success!, success: true),
       if (error != null && !busy)
         StudentErrorState(message: error!, onRetry: () => run(load)),
-      if (busy && data == null && screen != 'Detail')
+      if (busy && data == null && screen != 'Detail' && screen != 'Help')
         StudentLoadingState(dashboard: screen == 'Dashboard')
       else
         StudentPageEntrance(key: ValueKey(screen), child: content()),
@@ -2450,7 +2457,7 @@ class _TrackerHomeState extends State<TrackerHome> {
                         ),
                         const SizedBox(height: 7),
                         const Text(
-                          'Development environment • test accounts',
+                          'University Document Request Portal',
                           textAlign: TextAlign.center,
                           style: TextStyle(
                             color: StudentColors.muted,
@@ -2605,6 +2612,7 @@ class _TrackerHomeState extends State<TrackerHome> {
         ('Requests', Icons.description_outlined),
         ('Notifications', Icons.notifications_none_rounded),
         ('Automation', Icons.auto_awesome_outlined),
+        ('Help', Icons.help_outline_rounded),
       ],
       child: staffWorkspace(),
     );

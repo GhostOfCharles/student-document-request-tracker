@@ -1,0 +1,13 @@
+=== Week 17 Complete Recovery Rehearsal (2026-11-23T01:16:26.393962+00:00) ===
+[pre-backup] requests=3 active_files=5 triggers=22
+[backup] duration_s=0.828 sql_bytes=97645 zip_bytes=1608
+[disaster-simulated] tables=0 private_files=0
+[restored] duration_s=4.876 alembic_rev=0002_published_children requests=3 triggers=22 file_hashes=5/5
+[scheduler-post-restore] {"event": "scan_completed", "records_scanned": 3, "run_id": 3, "tasks_created": 0, "timestamp": "2026-11-23T01:16:38.325632Z"}
+[scheduler-post-restore] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[scheduler-post-restore] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[scheduler-post-restore] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[scheduler-post-restore] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[scheduler-post-restore] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[scheduler-post-restore] {"event": "scheduler_started", "timestamp": "2026-11-23T01:16:38.736720Z"}
+[scheduler-shutdown] clean stop

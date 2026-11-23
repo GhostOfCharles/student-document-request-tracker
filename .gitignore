@@ -2,6 +2,7 @@
 *.class
 *.log
 !evidence/week16/logs/*.log
+!evidence/week17/logs/*.log
 .env
 .env.*
 !.env.example
@@ -51,6 +52,7 @@ migrate_working_dir/
 !/evidence/week14/
 !/evidence/week15/
 !/evidence/week16/
+!/evidence/week17/
 /docs/specification/
 
 # Local browser automation artifacts
