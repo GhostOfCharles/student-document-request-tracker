@@ -1,0 +1,26 @@
+=== flutter analyze ===
+Analyzing student_document_request_tracker...                   
+No issues found! (ran in 3.1s)
+
+=== flutter test -r expanded ===
+00:00 +0: loading C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/help_page_test.dart
+00:00 +0: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/help_page_test.dart: Student Help (S11) renders required topics and filters search
+00:03 +1: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/help_page_test.dart: Student Help (S11) renders required topics and filters search
+00:03 +2: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/help_page_test.dart: Student Help (S11) renders required topics and filters search
+00:04 +3: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/visual_system_test.dart: Dashboard preserves all counts at width 320.0
+00:04 +4: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/visual_system_test.dart: Dashboard preserves all counts at width 320.0
+00:04 +5: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/service_focus_carousel_test.dart: Arrows act only within carousel focus and stop at boundaries
+00:05 +6: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/service_focus_carousel_test.dart: Arrows act only within carousel focus and stop at boundaries
+00:05 +7: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:05 +8: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:06 +9: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:06 +10: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:06 +11: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:06 +12: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:07 +13: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:08 +14: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:08 +15: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Rejected login shows credential error instead of session expiry
+00:09 +16: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Dynamic fields and required server-configured validation
+00:10 +17: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Correction form disables unchanged requirements
+00:10 +18: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: API returns safe network and validation errors
+00:10 +19: All tests passed!

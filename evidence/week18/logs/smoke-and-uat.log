@@ -1,0 +1,31 @@
+=== Week 18 Live Staging Smoke & Integrity Checks (2026-12-03T00:35:06.703848+00:00) ===
+Web Proxy URL: http://localhost:8080
+Direct FastAPI Backend: http://127.0.0.1:8081
+[PASS] OpenAPI sync check -> live paths=47, saved paths=47 (exact match)
+[PASS] Nginx serves Flutter Web release bundle at http://localhost:8080/ -> HTTP 200
+[PASS] Swagger UI /docs reachable -> HTTP 200
+[PASS] GET /api/v1/auth/csrf (anon) -> HTTP 200
+[PASS] POST /api/v1/auth/login rejects invalid credentials -> HTTP 401
+[PASS] Renew CSRF token before valid login -> HTTP 200
+[PASS] POST /api/v1/auth/login (Student TEST-001) -> HTTP 200
+[PASS] GET /api/v1/services (published catalog) -> HTTP 200
+[PASS] GET /api/v1/dashboard (student) -> HTTP 200
+[PASS] GET /api/v1/requests (student scoped) -> HTTP 200
+[PASS] GET /api/v1/notifications (student) -> HTTP 200
+[PASS] Student denied staff automation route -> HTTP 403
+[PASS] Unknown API route remains JSON 404 (not SPA HTML) -> HTTP 404
+[PASS] Renew CSRF token for logout -> HTTP 200
+[PASS] POST /api/v1/auth/logout -> HTTP 204
+[PASS] Revoked session rejected on /auth/me -> HTTP 401
+[PASS] Unauthenticated /api/v1/files/1 rejected -> HTTP 401
+[PASS] GET /api/v1/auth/csrf (staff) -> HTTP 200
+[PASS] POST /api/v1/auth/login (Staff registrar@example.test) -> HTTP 200
+[PASS] GET /api/v1/dashboard (staff) -> HTTP 200
+[PASS] GET /api/v1/staff/services -> HTTP 200
+[PASS] GET /api/v1/requests (staff queue) -> HTTP 200
+[PASS] GET /api/v1/staff/automation/jobs -> HTTP 200
+[PASS] GET /api/v1/staff/alerts -> HTTP 200
+[PASS] GET /api/v1/staff/audit-logs -> HTTP 200
+[PASS] Renew CSRF token for staff actions -> HTTP 200
+[PASS] GET /api/v1/staff/reports/daily (populated snapshot) -> HTTP 200
+=== SMOKE SUMMARY: 26/26 PASSED ===

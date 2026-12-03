@@ -1,7 +1,7 @@
 # Project Implementation Progress
 
-**Last Updated**: 23 November 2026  
-**Current Milestone**: Week 17 Complete (Ready for Week 18 Release Freeze & Handover)  
+**Last Updated**: 3 December 2026  
+**Current Milestone**: Week 18 Complete (Release v1.0.0 Frozen, Verified & Handed Over)  
 
 ---
 
@@ -14,11 +14,24 @@
 | **Week 15** | Integration and usability testing; verify invalid transitions, uploads, retry races, responsive layouts, error handling; defect resolution | Test matrix (`evidence/week15/test-matrix.md`), defect register (`evidence/week15/defect-register.md`), passing suites, 7 visual demonstrations, updated docs | **COMPLETE** |
 | **Week 16** | Evaluate VPS hosting against persistent Python, MySQL, private storage, HTTPS and scheduler requirements; test environment deployment | Deployment configs (`deploy/`), VPS evaluation (`evidence/week16/vps-evaluation.md`), staging smoke tests, scheduler restart logs, protected download tests, paired restore evidence | **COMPLETE** |
 | **Week 17** | User acceptance with controlled evidence, help content refinement, complete demonstration and recovery rehearsal | UAT results (`evidence/week17/uat-results.md`), issue dispositions (`issue-dispositions.md`), `S11`/`T11` Help views, 13 interface captures, demo & recovery procedures | **COMPLETE** |
-| **Week 18** | Freeze assessed release, finalize documentation, archive evidence, handover and presentation | Tagged GitHub release, migration inventory, final documentation, demonstration recording | *Upcoming* |
+| **Week 18** | Freeze assessed release, finalize documentation, archive evidence, handover and presentation | Annotated tag `v1.0.0-week18`, synced 47-path OpenAPI contract, final release bundle, full verification logs, `handover-checklist.pdf`, viva materials | **COMPLETE** |
 
 ---
 
-## 2. Week 17 Verification Checklist
+## 2. Week 18 Final Release & Handover Checklist
+
+| Criterion | Target | Verification Result | Evidence Reference |
+|---|---|---|---|
+| **UI Polish & Build** | Fix UTF-8 bullet separators (`•`) & compile release bundle | **PASS** (`40` files, `43,138,501` bytes) | `lib/main.dart`, `release/EV10_release_build.png`, `release/release-inventory.json` |
+| **OpenAPI & Contract Sync** | Match `docs/api-openapi.json` to live FastAPI routes | **PASS** (`47/47` paths exact match) | `docs/api-openapi.json`, `docs/api-contract.md`, `logs/smoke-and-uat.log` |
+| **Static Quality & Automated Tests** | 0 analyzer issues; all Flutter & MySQL pytest cases pass | **PASS** (`0` issues, `19/19` Flutter, `19/19` Pytest) | `testing/EV14_final_test_results.png`, `testing/final-testing-log.txt` |
+| **Live Staging Smoke & Scheduler** | Nginx (`:8080`) → FastAPI (`:8081`) → MySQL (`sdrt_staging`) + Scheduler | **PASS** (`26/26` HTTP checks, `0` browser errors) | `testing/EV13_final_smoke_test.png`, `logs/scheduler-verification.log`, `screenshots/EV01`–`EV09` |
+| **Database & Migration Inventory** | Document all tables, Alembic revisions, and MySQL triggers | **VERIFIED** (`24` tables, `22` triggers, `0002_published_children`) | `documentation/migration-and-database-inventory.md`, `release/migration-inventory.md` |
+| **Release Freeze & Handover** | Clean repository state, annotated Git tag, and handover checklist | **COMPLETE** (`v1.0.0-week18`) | `handover/handover-checklist.pdf`, `handover/EV15`–`EV16`, `logs/git-release-freeze.log` |
+
+---
+
+## 3. Week 17 Verification Checklist
 
 | Criterion | Target | Verification Result | Evidence Reference |
 |---|---|---|---|
@@ -31,7 +44,7 @@
 
 ---
 
-## 3. Week 16 Verification Checklist
+## 4. Week 16 Verification Checklist
 
 | Criterion | Target | Verification Result | Evidence Reference |
 |---|---|---|---|
@@ -45,7 +58,7 @@
 
 ---
 
-## 4. Week 15 Verification Checklist
+## 5. Week 15 Verification Checklist
 
 | Criterion | Target | Verification Result | Evidence Reference |
 |---|---|---|---|
@@ -63,7 +76,7 @@
 
 ---
 
-## 5. Operational State at Handover
+## 6. Operational State at Handover
 
 * **Local Backend Service**: FastAPI running on `http://localhost:8000` (dev) and verified behind Nginx `1.30.4` on `http://localhost:8080` -> `127.0.0.1:8081` (staging).
 * **Database Service**: MySQL 8.4.3 (Laragon) running on port 3306 with schemas `sdrt` (dev seed), `sdrt_test` (disposable test schema), and `sdrt_staging` (isolated Week 16 staging schema).

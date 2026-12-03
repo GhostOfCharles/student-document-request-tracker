@@ -1,4 +1,4 @@
-# Implemented Week 13 API contract
+# Implemented API Contract (Final Release v1.0.0)
 
 Base path /api/v1. JSON input models reject unknown properties. Sessions are opaque server-managed cookies; all state-changing calls require an allowed Origin, binding cookie and signed X-CSRF-Token. GET /auth/csrf returns the token; login renews binding, so fetch a fresh token after login. Session cookie is HttpOnly, SameSite=Lax, absolute 8 hours or 30 days for remember_me, Secure except explicit local HTTP development.
 
@@ -50,7 +50,7 @@ A paid service additionally supplies payment.reference and payment.receipt_file_
 
 Errors use {code,detail,field_errors,trace_id}; no SQL, file path or secret is returned. Important statuses: 201 new resource; 200 read/action/replay; 204 logout/deletion; 401 authentication/credentials; 403 permission/CSRF; 404 inaccessible resource/missing summary; 409 workflow/concurrency/idempotency/payment; 413 file size; 415 file type; 422 validation; 429 login throttling with Retry-After; 500 safe internal failure; 503 database unavailable.
 
-## Week 14 development additions
+## Account Registration & Registrar Service Management Endpoints (Added Week 14)
 
 All state-changing routes require the existing CSRF and origin checks. Public registration is restricted to development and test: student-number ownership is not verified. Recovery by email or SMS is not implemented.
 

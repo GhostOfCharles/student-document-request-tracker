@@ -813,7 +813,7 @@ class _TrackerHomeState extends State<TrackerHome> {
                         leading: const Icon(Icons.description_outlined),
                         title: Text(item['name']),
                         subtitle: Text(
-                          '${item['description']}\n${item['processing_days']} days ? ${item['payment_required'] ? 'Payment evidence' : 'No payment'}',
+                          '${item['description']}\n${item['processing_days']} days • ${item['payment_required'] ? 'Payment evidence' : 'No payment'}',
                         ),
                         isThreeLine: true,
                         trailing: const Icon(Icons.chevron_right),
@@ -1954,7 +1954,7 @@ class _TrackerHomeState extends State<TrackerHome> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Text(
-                    'Asia/Manila date ${data['summary']['summary_date']} ? generated ${data['summary']['generated_at']}',
+                    'Asia/Manila date ${data['summary']['summary_date']} • generated ${data['summary']['generated_at']}',
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
                   const SizedBox(height: StudentSpace.itemGap),
@@ -2054,9 +2054,9 @@ class _TrackerHomeState extends State<TrackerHome> {
               for (final job in data['jobs'])
                 ListTile(
                   contentPadding: EdgeInsets.zero,
-                  title: Text('Job ${job['id']} ? ${job['job_type']}'),
+                  title: Text('Job ${job['id']} • ${job['job_type']}'),
                   subtitle: Text(
-                    'Attempts ${job['attempt_count']}/${job['max_attempts']} ? ${job['last_error_code'] ?? 'No failure recorded'}',
+                    'Attempts ${job['attempt_count']}/${job['max_attempts']} • ${job['last_error_code'] ?? 'No failure recorded'}',
                   ),
                   trailing: Row(
                     mainAxisSize: MainAxisSize.min,
@@ -2088,7 +2088,7 @@ class _TrackerHomeState extends State<TrackerHome> {
                       contentPadding: EdgeInsets.zero,
                       title: Text(item['job_name']),
                       subtitle: Text(
-                        '${item['started_at']} ? scanned ${item['records_scanned']} ? tasks ${item['tasks_created']} ? ${item['error_code'] ?? ''}',
+                        '${item['started_at']} • scanned ${item['records_scanned']} • tasks ${item['tasks_created']} • ${item['error_code'] ?? ''}',
                       ),
                       trailing: StudentStatusBadge(status: item['status']),
                     ),
@@ -2111,9 +2111,9 @@ class _TrackerHomeState extends State<TrackerHome> {
                   for (final entry in data['audits'])
                     ListTile(
                       contentPadding: EdgeInsets.zero,
-                      title: Text('${entry['action']} ? ${entry['result']}'),
+                      title: Text('${entry['action']} • ${entry['result']}'),
                       subtitle: Text(
-                        '${displayDate(entry['created_at'])} ? ${entry['target_type']} ${entry['target_id'] ?? ''}',
+                        '${displayDate(entry['created_at'])} • ${entry['target_type']} ${entry['target_id'] ?? ''}',
                       ),
                     ),
                 ],

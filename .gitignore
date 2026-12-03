@@ -3,6 +3,7 @@
 *.log
 !evidence/week16/logs/*.log
 !evidence/week17/logs/*.log
+!evidence/week18/logs/*.log
 .env
 .env.*
 !.env.example
@@ -13,6 +14,7 @@ AGENTS.md
 *.docx
 *.doc
 *.pdf
+!evidence/week18/handover/handover-checklist.pdf
 # Local database files and backups should never enter source control.
 *.sql
 *.sql.gz
@@ -53,6 +55,7 @@ migrate_working_dir/
 !/evidence/week15/
 !/evidence/week16/
 !/evidence/week17/
+!/evidence/week18/
 /docs/specification/
 
 # Local browser automation artifacts

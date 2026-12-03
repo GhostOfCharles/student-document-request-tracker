@@ -1,0 +1,111 @@
+STUDENT DOCUMENT REQUEST TRACKER — WEEK 18 FINAL VERIFICATION LOG
+
+Generated UTC: 2026-12-03T00:36:07.809080+00:00
+
+=== flutter analyze ===
+Analyzing student_document_request_tracker...                   
+No issues found! (ran in 3.1s)
+
+=== flutter test -r expanded ===
+00:00 +0: loading C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/help_page_test.dart
+00:00 +0: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/help_page_test.dart: Student Help (S11) renders required topics and filters search
+00:03 +1: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/help_page_test.dart: Student Help (S11) renders required topics and filters search
+00:03 +2: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/help_page_test.dart: Student Help (S11) renders required topics and filters search
+00:04 +3: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/visual_system_test.dart: Dashboard preserves all counts at width 320.0
+00:04 +4: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/visual_system_test.dart: Dashboard preserves all counts at width 320.0
+00:04 +5: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/service_focus_carousel_test.dart: Arrows act only within carousel focus and stop at boundaries
+00:05 +6: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/service_focus_carousel_test.dart: Arrows act only within carousel focus and stop at boundaries
+00:05 +7: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:05 +8: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:06 +9: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:06 +10: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:06 +11: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:06 +12: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:07 +13: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:08 +14: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Login labels, invalid input and narrow layout
+00:08 +15: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Rejected login shows credential error instead of session expiry
+00:09 +16: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Dynamic fields and required server-configured validation
+00:10 +17: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: Correction form disables unchanged requirements
+00:10 +18: C:/Users/charl/Projects/Flutter/Student Document Request Tracker/student_document_request_tracker/test/widget_test.dart: API returns safe network and validation errors
+00:10 +19: All tests passed!
+
+=== alembic -c backend/alembic.ini current ===
+0002_published_children (head)
+
+=== pytest backend/tests backend/week14_tests -v ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.8, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\charl\Projects\Flutter\Student Document Request Tracker\student_document_request_tracker\backend\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\charl\Projects\Flutter\Student Document Request Tracker\student_document_request_tracker
+plugins: anyio-4.15.1
+collecting ... collected 19 items
+
+backend/tests/test_acceptance_edges.py::test_pdf_jpeg_png_and_duplicate_file_slots PASSED [  5%]
+backend/tests/test_acceptance_edges.py::test_atomic_invalid_submission_and_canonical_replay PASSED [ 10%]
+backend/tests/test_acceptance_edges.py::test_pinned_service_deactivation_and_file_isolation PASSED [ 15%]
+backend/tests/test_acceptance_edges.py::test_login_throttle_and_cookie_contract PASSED [ 21%]
+backend/tests/test_acceptance_edges.py::test_lease_renewal_and_recipient_authorization PASSED [ 26%]
+backend/tests/test_week13.py::test_typed_inputs PASSED                   [ 31%]
+backend/tests/test_week13.py::test_auth_csrf_roles_and_expiry PASSED     [ 36%]
+backend/tests/test_week13.py::test_unpaid_lifecycle_and_replay PASSED    [ 42%]
+backend/tests/test_week13.py::test_payment_and_immutable_correction PASSED [ 47%]
+backend/tests/test_week13.py::test_upload_validation_and_notes PASSED    [ 52%]
+backend/tests/test_week13.py::test_aging_summary_cleanup_and_read PASSED [ 57%]
+backend/tests/test_week13.py::test_failure_recovery_and_manual_action PASSED [ 63%]
+backend/tests/test_week13.py::test_concurrent_submission_and_staff_race PASSED [ 68%]
+backend/week14_tests/test_service_accounts.py::test_registration_profile_password_and_session_revocation PASSED [ 73%]
+backend/week14_tests/test_service_accounts.py::test_service_manager_versions_and_request_pinning PASSED [ 78%]
+backend/week14_tests/test_service_accounts.py::test_configuration_rejects_invalid_payment_and_file_rules PASSED [ 84%]
+backend/week14_tests/test_service_accounts.py::test_password_whitespace_is_preserved PASSED [ 89%]
+backend/week14_tests/test_service_accounts.py::test_temporary_staff_password_must_be_changed PASSED [ 94%]
+backend/week14_tests/test_service_accounts.py::test_student_cancellation_respects_workflow_states PASSED [100%]
+
+============================== warnings summary ===============================
+backend\.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\charl\Projects\Flutter\Student Document Request Tracker\student_document_request_tracker\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 19 passed, 1 warning in 48.88s ========================
+
+=== Week 18 Live Staging Smoke & Integrity Checks (2026-12-03T00:35:06.703848+00:00) ===
+Web Proxy URL: http://localhost:8080
+Direct FastAPI Backend: http://127.0.0.1:8081
+[PASS] OpenAPI sync check -> live paths=47, saved paths=47 (exact match)
+[PASS] Nginx serves Flutter Web release bundle at http://localhost:8080/ -> HTTP 200
+[PASS] Swagger UI /docs reachable -> HTTP 200
+[PASS] GET /api/v1/auth/csrf (anon) -> HTTP 200
+[PASS] POST /api/v1/auth/login rejects invalid credentials -> HTTP 401
+[PASS] Renew CSRF token before valid login -> HTTP 200
+[PASS] POST /api/v1/auth/login (Student TEST-001) -> HTTP 200
+[PASS] GET /api/v1/services (published catalog) -> HTTP 200
+[PASS] GET /api/v1/dashboard (student) -> HTTP 200
+[PASS] GET /api/v1/requests (student scoped) -> HTTP 200
+[PASS] GET /api/v1/notifications (student) -> HTTP 200
+[PASS] Student denied staff automation route -> HTTP 403
+[PASS] Unknown API route remains JSON 404 (not SPA HTML) -> HTTP 404
+[PASS] Renew CSRF token for logout -> HTTP 200
+[PASS] POST /api/v1/auth/logout -> HTTP 204
+[PASS] Revoked session rejected on /auth/me -> HTTP 401
+[PASS] Unauthenticated /api/v1/files/1 rejected -> HTTP 401
+[PASS] GET /api/v1/auth/csrf (staff) -> HTTP 200
+[PASS] POST /api/v1/auth/login (Staff registrar@example.test) -> HTTP 200
+[PASS] GET /api/v1/dashboard (staff) -> HTTP 200
+[PASS] GET /api/v1/staff/services -> HTTP 200
+[PASS] GET /api/v1/requests (staff queue) -> HTTP 200
+[PASS] GET /api/v1/staff/automation/jobs -> HTTP 200
+[PASS] GET /api/v1/staff/alerts -> HTTP 200
+[PASS] GET /api/v1/staff/audit-logs -> HTTP 200
+[PASS] Renew CSRF token for staff actions -> HTTP 200
+[PASS] GET /api/v1/staff/reports/daily (populated snapshot) -> HTTP 200
+=== SMOKE SUMMARY: 26/26 PASSED ===
+
+=== Week 18 Scheduler Verification (2026-12-03T00:36:02.112568+00:00) ===
+{"event": "scan_completed", "records_scanned": 3, "run_id": 6, "tasks_created": 2, "timestamp": "2026-12-03T00:36:06.246606Z"}
+Adding job tentatively -- it will be properly scheduled when the scheduler starts
+Adding job tentatively -- it will be properly scheduled when the scheduler starts
+Adding job tentatively -- it will be properly scheduled when the scheduler starts
+Adding job tentatively -- it will be properly scheduled when the scheduler starts
+Adding job tentatively -- it will be properly scheduled when the scheduler starts
+{"event": "scheduler_started", "timestamp": "2026-12-03T00:36:06.799824Z"}
+[scheduler] clean shutdown verified (exit handled cleanly)

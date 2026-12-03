@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-03T00:36:07.845159+00:00",
+  "flutter_version": "3.47.8 (Dart 3.13.7)",
+  "python_version": "3.14.8",
+  "alembic_revision": "0002_published_children",
+  "openapi_paths": 47,
+  "build_web_file_count": 40,
+  "build_web_total_bytes": 43138501,
+  "sample_bundle_files": [
+    {
+      "path": ".last_build_id",
+      "bytes": 32
+    },
+    {
+      "path": "assets\\AssetManifest.bin",
+      "bytes": 194
+    },
+    {
+      "path": "assets\\AssetManifest.bin.json",
+      "bytes": 262
+    },
+    {
+      "path": "assets\\FontManifest.json",
+      "bytes": 465
+    },
+    {
+      "path": "assets\\NOTICES",
+      "bytes": 1331959
+    },
+    {
+      "path": "assets\\assets\\fonts\\Inter-Variable.ttf",
+      "bytes": 876576
+    },
+    {
+      "path": "assets\\fonts\\MaterialIcons-Regular.otf",
+      "bytes": 18556
+    },
+    {
+      "path": "assets\\packages\\cupertino_icons\\assets\\CupertinoIcons.ttf",
+      "bytes": 1472
+    },
+    {
+      "path": "assets\\shaders\\ink_sparkle.frag",
+      "bytes": 8890
+    },
+    {
+      "path": "assets\\shaders\\stretch_effect.frag",
+      "bytes": 6737
+    },
+    {
+      "path": "canvaskit\\canvaskit.js",
+      "bytes": 86987
+    },
+    {
+      "path": "canvaskit\\canvaskit.js.symbols",
+      "bytes": 1356926
+    },
+    {
+      "path": "canvaskit\\canvaskit.wasm",
+      "bytes": 7284602
+    },
+    {
+      "path": "canvaskit\\chromium\\canvaskit.js",
+      "bytes": 86226
+    },
+    {
+      "path": "canvaskit\\chromium\\canvaskit.js.symbols",
+      "bytes": 1235870
+    },
+    {
+      "path": "canvaskit\\chromium\\canvaskit.wasm",
+      "bytes": 5428806
+    },
+    {
+      "path": "canvaskit\\skwasm.js",
+      "bytes": 63537
+    },
+    {
+      "path": "canvaskit\\skwasm.js.symbols",
+      "bytes": 1540006
+    },
+    {
+      "path": "canvaskit\\skwasm.wasm",
+      "bytes": 3593715
+    },
+    {
+      "path": "canvaskit\\skwasm_heavy.js",
+      "bytes": 63650
+    }
+  ]
+}
